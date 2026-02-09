@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Caisse Bar</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+    <h1>Caisse du Bar</h1>
+    <div id="boissons">
+        <button onclick="ajouter('Fanta')">Fanta (1,50€)</button>
+        <button onclick="ajouter('Coca')">Coca (1,50€)</button>
+        <button onclick="ajouter('Coca Zero')">Coca Zero (1,50€)</button>
+        <button onclick="ajouter('Ice Tea Peche')">Ice Tea Pêche (1,50€)</button>
+        <button onclick="ajouter('Jupiler')">Jupiler (2€)</button>
+        <button onclick="ajouter('Tango')">Tango (2€)</button>
+        <button onclick="ajouter('Mazout')">Mazout (2€)</button>
+        <button onclick="ajouter('Hoegaarden rose')">Hoegaarden rosé (2€)</button>
+        <button onclick="ajouter('Eau plate')">Eau plate (1,50€)</button>
+        <button onclick="ajouter('Eau pétillante')">Eau pétillante (1,50€)</button>
+        <button onclick="ajouter('Djo Bacq')">Djo Bacq (3€)</button>
+        <button onclick="ajouter('Gribousine')">Gribousine (3€)</button>
+        <button onclick="ajouter('Gribousine brune')">Gribousine brune (3€)</button>
+        <button onclick="ajouter('Rosé')">Rosé (3€)</button>
+        <button onclick="ajouter('Blanc')">Blanc (3€)</button>
+        <button onclick="ajouter('Café')">Café (2€)</button>
+        
+    </div>
+    <div id="commande">
+        <h2>Commande en cours</h2>
+        <ul id="liste-commande"></ul>
+        <p>Total à payer : <span id="total">0.00</span> €</p>
+        <button onclick="validerCommande()">Valider la commande</button>
+        <button onclick="annulerCommande()">Annuler</button>
+    </div>
+    
+    <div id="ventes">
+        <h2>Total des ventes : <span id="total-ventes">0.00</span> €</h2>
+        <h3>Stock actuel</h3>
+        <ul id="liste-stock"></ul>
+    </div>
+    <div id="historique">
+        <h2>Historique des commandes</h2>
+        <ul id="liste-historique"></ul>
+        <!-- À placer dans ton fichier HTML -->
+        <button id="btn-pdf">Télécharger l’historique PDF</button>
+        <button id="btn-supprimer-historique">Supprimer l’historique</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

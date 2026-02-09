@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f8f8;
+    margin: 0;
+    padding: 20px;
+}
+h1 {
+    text-align: center;
+}
+h1,
+h2 {
+    color: #333;
+}
+
+#boissons button,
+#commande button,
+#historique button {
+    margin: 5px;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 500;
+    color:#fff;
+    border-radius: 5px;
+    border: 1px solid #15162e;
+    background-color: rgb(14, 146, 146);
+}
+#commande button:last-child,
+#historique button:last-child {
+    background-color: #df4e43;
+}
+#commande button:last-child:hover,
+#historique button:last-child:hover {
+    background-color: #ec6c63;
+    cursor: pointer;
+}
+#historique button:last-child {
+    background-color: #df4e43;
+}
+
+#commande,
+#ventes {
+    margin-top: 30px;
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px #ccc;
+}
+
+#boissons button:hover,
+#commande button:hover,
+#historique button:hover {
+    background-color: #4ad1d1;
+    cursor: pointer;
+}
+
+#liste-commande,
+#liste-stock {
+    list-style: none;
+    padding: 0;
+}
+
+#liste-commande li,
+#liste-stock li {
+    margin-bottom: 5px;
+}
